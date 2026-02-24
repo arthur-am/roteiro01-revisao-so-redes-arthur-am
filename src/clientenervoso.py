@@ -38,7 +38,7 @@ if __name__ == "__main__":
     
     threads = []
     # Dispara 10 clientes para garantir que a fila estoure
-    for i in range(1, 11):
+    for i in range(1, 201):
         t = threading.Thread(target=cliente_nervoso, args=(i,))
         threads.append(t)
         t.start()
